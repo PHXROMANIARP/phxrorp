@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PHX Romania</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#0b0b0d] text-slate-200 antialiased">
+  <header class="max-w-6xl mx-auto p-6">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <img src="logo.svg" alt="PHX Romania" class="w-12 h-12 rounded-lg shadow-md"/>
+        <div>
+          <div class="font-semibold text-white">PHX Romania</div>
+          <div class="text-sm text-slate-400">Server FiveM • Comunitate RO</div>
+        </div>
+      </div>
+      <nav class="flex items-center gap-6">
+        <a href="#" class="text-slate-300 hover:text-white">Dashboard</a>
+        <a href="#" class="text-slate-300 hover:text-white">Regulamente</a>
+        <a href="#" class="text-slate-300 hover:text-white">Reclamații Staff</a>
+        <a href="#" class="text-slate-300 hover:text-white">Sugestii</a>
+        <a href="#" class="text-slate-300 hover:text-white">Cerere Unban</a>
+        <div class="relative">
+          <button id="langBtn" class="px-3 py-1 bg-[#0f1724]/50 rounded-md text-sm">Romanian ▾</button>
+          <div id="langMenu" class="hidden absolute right-0 mt-2 w-40 bg-[#0b0b0d] border border-slate-800 rounded-md shadow-lg">
+            <button class="w-full text-left px-4 py-2 text-sm hover:bg-slate-800">Romanian</button>
+            <button class="w-full text-left px-4 py-2 text-sm hover:bg-slate-800">English</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <section class="bg-gradient-to-b from-[#1f1b2b]/50 to-[#0b0b0d]/60 rounded-2xl p-6 shadow-2xl">
+      <div class="p-6 bg-[#0b0b0d]/40 rounded-lg">
+        <h1 class="text-2xl font-semibold mb-2">Bun venit pe PHX Romania</h1>
+        <p class="text-slate-400 mb-4">Alătură-te comunității noastre pe Discord sau intră direct pe server.</p>
+        <div class="flex gap-4">
+          <a class="px-5 py-2 rounded-md bg-indigo-600 hover:bg-indigo-500 text-white">Intră pe Discord</a>
+          <a class="px-5 py-2 rounded-md bg-green-500 hover:bg-green-400 text-white">Join Server</a>
+        </div>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div class="p-6 bg-[#0b0b0d]/40 border border-slate-800 rounded-xl">
+          <h3 class="text-lg font-semibold text-slate-100 mb-2">Roleplay Avansat</h3>
+          <p class="text-slate-400 text-sm">Experiență reală cu reguli stricte și facțiuni echilibrate.</p>
+        </div>
+        <div class="p-6 bg-[#0b0b0d]/40 border border-slate-800 rounded-xl">
+          <h3 class="text-lg font-semibold text-slate-100 mb-2">Mafii și Facțiuni</h3>
+          <p class="text-slate-400 text-sm">Intră în lumea mafiotilor sau alte facțiuni exclusive.</p>
+        </div>
+        <div class="p-6 bg-[#0b0b0d]/40 border border-slate-800 rounded-xl">
+          <h3 class="text-lg font-semibold text-slate-100 mb-2">Medici & Poliție</h3>
+          <p class="text-slate-400 text-sm">Roluri importante pentru RP realist și aventuri captivante.</p>
+        </div>
+        <div class="p-6 bg-[#0b0b0d]/40 border border-slate-800 rounded-xl">
+          <h3 class="text-lg font-semibold text-slate-100 mb-2">Evenimente Săptămânale</h3>
+          <p class="text-slate-400 text-sm">Premii, misiuni speciale și distracție garantată.</p>
+        </div>
+      </div>
+
+      <footer class="mt-8 text-center text-slate-400 text-sm">PHX Romania — Toate drepturile rezervate • 2025</footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
